@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background:rgb(233, 137, 233);
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+   background: hsla(137, 78%, 49%, 0.824);
+    width: 400px;
+    margin:30px auto;
+    padding: 15px 25px;
+  
+}
+.container h2{
+  padding: 10px;
+  border-bottom: 1px solid white;
+}
+img{
+  margin-left: 110px;
+  width: 160px;
+  height: 70px;
+  display: flex;
+}
+.section label{
+  display: block;
+  padding: 6px;
+}
+.section input, select{
+  width: 90%;
+  padding: 2px;
+}
+.section{
+  background-color: rgb(37, 130, 206);
+  padding:20px;
+  margin: 20px;
+  border: solid white 1px;
+}
+.section h3{
+  border-bottom: solid white 1px;
+}
+.section3{
+  background-color: rgb(37, 130, 206);
+  padding:20px;
+  margin: 20px;
+  border: solid white 1px;
+}
+.section3 h3{
+  border-bottom: solid white 1px;
+}
+
+.subjects{
+  display: grid;
+  grid-template-columns: repeat(3,100px);
+
+}
+.subjects label{
+  background-color: white;
+  margin: 3px;
+  
+}
+.buttons{
+  text-align: center;
+}
+.regi{
+  background-color: rgba(6, 6, 108, 0.826);
+   width: 150px;
+   border: none;
+   color: white;
+   padding: 5px;
+}
+
+button{
+  background-color: rgb(237, 36, 36);
+  color: white;
+  padding: 5px;
+  border: none;
+  width: 100px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 14px;
+}
+
+.container1{
+background-color: rgba(160, 21, 30, 0.826);
+   width: 150px;
+   border: none;
+   color: rgb(143, 39, 39);
+   padding: 5px;
+
+}
